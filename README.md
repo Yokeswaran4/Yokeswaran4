@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yokeswaran-n-27ba1837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-f7a8c1?style=for-the-badge&logo=linkedin&logoColor=2b1d23&labelColor=2b1d23" alt="LinkedIn"></a>
-  <a href="mailto:yokeswaranyogi2008@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_me-f7a8c1?style=for-the-badge&logo=gmail&logoColor=2b1d23&labelColor=2b1d23" alt="Email"></a>
-  <a href="https://yokeswaran4.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-f7a8c1?style=for-the-badge&logo=githubpages&logoColor=2b1d23&labelColor=2b1d23" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/yokeswaran-n-27ba1837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-f7a8c1?style=for-the-badge&logo=linkedin&logoColor=f7a8c1&labelColor=2b1d23" alt="LinkedIn"></a>
+  <a href="mailto:yokeswaranyogi2008@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_me-f7a8c1?style=for-the-badge&logo=gmail&logoColor=f7a8c1&labelColor=2b1d23" alt="Email"></a>
+  <a href="https://yokeswaran.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-f7a8c1?style=for-the-badge&logo=vercel&logoColor=f7a8c1&labelColor=2b1d23" alt="Portfolio"></a>
   <img src="https://komarev.com/ghpvc/?username=Yokeswaran4&label=Profile+views&color=f7a8c1&style=for-the-badge&labelColor=2b1d23" alt="Profile views">
 </p>
 
-## 🌸 ~/about
+## 👤 ~/about
 
 ```text
 yokeswaran@github
@@ -28,7 +28,7 @@ OS        Linux (daily), Windows, Android
 Shell     git, bash
 ```
 
-## 🌸 ~/stack
+## 🛠️ ~/stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-2b1d23?style=for-the-badge&logo=python&logoColor=f7a8c1" alt="Python">
@@ -40,7 +40,7 @@ Shell     git, bash
   <img src="https://img.shields.io/badge/Linux-2b1d23?style=for-the-badge&logo=linux&logoColor=f7a8c1" alt="Linux">
 </p>
 
-## 🌸 ~/projects
+## 🚀 ~/projects
 
 ### [Y Connect](https://github.com/Yokeswaran4/Y-Connect)
 
@@ -60,31 +60,31 @@ Keep your Android phone and your Linux or Windows computer in sync over your loc
 </table>
 
 <p>
-  <a href="https://yokeswaran4.github.io/Y-Connect/"><img src="https://img.shields.io/badge/Website-f7a8c1?style=flat-square&labelColor=2b1d23" alt="Website"></a>
+  <a href="https://yokeswaran.vercel.app/Y-Connect/"><img src="https://img.shields.io/badge/Website-f7a8c1?style=flat-square&labelColor=2b1d23" alt="Website"></a>
   <a href="https://github.com/Yokeswaran4/Y-Connect/releases/latest"><img src="https://img.shields.io/badge/Download-f7a8c1?style=flat-square&labelColor=2b1d23" alt="Download"></a>
   <a href="https://github.com/Yokeswaran4/Y-Connect/issues"><img src="https://img.shields.io/badge/Report_a_bug-f7a8c1?style=flat-square&labelColor=2b1d23" alt="Report a bug"></a>
   <img src="https://img.shields.io/github/license/Yokeswaran4/Y-Connect?style=flat-square&color=f7a8c1&labelColor=2b1d23" alt="License">
 </p>
 
-## 🌸 ~/now
+## ⚡ ~/now
 
 - 🎓 Studying B.Tech IT, year 2 of 4
 - 📚 Going deeper into Java and Spring Boot
 - 🤝 Looking for internships and open-source collaboration
 
-## 🌸 ~/stats
+## 📊 ~/stats
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Yokeswaran4?style=for-the-badge&logo=github&logoColor=2b1d23&color=f7a8c1&labelColor=2b1d23" alt="Followers">
-  <img src="https://img.shields.io/github/stars/Yokeswaran4/Y-Connect?style=for-the-badge&logo=github&logoColor=2b1d23&color=f7a8c1&labelColor=2b1d23" alt="Y Connect stars">
-  <img src="https://img.shields.io/github/last-commit/Yokeswaran4/Y-Connect?style=for-the-badge&logo=git&logoColor=2b1d23&color=f7a8c1&labelColor=2b1d23" alt="Last commit">
+  <img src="https://img.shields.io/github/followers/Yokeswaran4?style=for-the-badge&logo=github&logoColor=f7a8c1&color=f7a8c1&labelColor=2b1d23" alt="Followers">
+  <img src="https://img.shields.io/github/stars/Yokeswaran4/Y-Connect?style=for-the-badge&logo=github&logoColor=f7a8c1&color=f7a8c1&labelColor=2b1d23" alt="Y Connect stars">
+  <img src="https://img.shields.io/github/last-commit/Yokeswaran4/Y-Connect?style=for-the-badge&logo=git&logoColor=f7a8c1&color=f7a8c1&labelColor=2b1d23" alt="Last commit">
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yokeswaran4&hide_border=true&background=00000000&ring=F7A8C1&fire=F7A8C1&currStreakLabel=F7A8C1&sideLabels=9a8089&currStreakNum=9a8089&sideNums=9a8089&dates=9a8089" alt="Contribution streak">
 </p>
 
-## 🌸 ~/contact
+## 📫 ~/contact
 
-📫 **yokeswaranyogi2008@gmail.com** · [LinkedIn](https://www.linkedin.com/in/yokeswaran-n-27ba1837b/) · [Portfolio](https://yokeswaran4.github.io)
+📫 **yokeswaranyogi2008@gmail.com** · [LinkedIn](https://www.linkedin.com/in/yokeswaran-n-27ba1837b/) · [Portfolio](https://yokeswaran.vercel.app)
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:c8456f,100:f7a8c1&height=90&section=footer" alt=""></p>
