@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yokeswaran-n-27ba1837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-f7a8c1?style=for-the-badge&logo=linkedin&logoColor=f7a8c1&labelColor=2b1d23" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/yokeswaran-n-27ba1837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-f7a8c1?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nI2Y3YThjMSc%2BPHBhdGggZD0nTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAweicvPjwvc3ZnPg%3D%3D&labelColor=2b1d23" alt="LinkedIn"></a>
   <a href="mailto:yokeswaranyogi2008@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_me-f7a8c1?style=for-the-badge&logo=gmail&logoColor=f7a8c1&labelColor=2b1d23" alt="Email"></a>
-  <a href="https://yokeswaran.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-f7a8c1?style=for-the-badge&logo=vercel&logoColor=f7a8c1&labelColor=2b1d23" alt="Portfolio"></a>
+  <a href="https://yokeswaran.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-f7a8c1?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZjdhOGMxJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc%2BPGNpcmNsZSBjeD0nMTInIGN5PScxMicgcj0nMTAnLz48cGF0aCBkPSdNMiAxMmgyME0xMiAyYTE1IDE1IDAgMCAxIDAgMjBhMTUgMTUgMCAwIDEgMC0yMCcvPjwvc3ZnPg%3D%3D&labelColor=2b1d23" alt="Portfolio"></a>
   <img src="https://komarev.com/ghpvc/?username=Yokeswaran4&label=Profile+views&color=f7a8c1&style=for-the-badge&labelColor=2b1d23" alt="Profile views">
 </p>
 
